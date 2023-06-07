@@ -13,7 +13,35 @@ prefetch SRR24751367 -X 100G
 fasterq-dump SRR24751367.sra
 ```
 
+## [Referensi](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/)
+1. [GCA_000001405.15_GRCh38_full_analysis_set.fna.bwa_index.tar.gz](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_full_analysis_set.fna.bwa_index.tar.gz)
+2. [GCA_000001405.15_GRCh38_full_analysis_set.fna.fai](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_full_analysis_set.fna.fai)
+3. [GCA_000001405.15_GRCh38_full_analysis_set.fna.gz](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.15_GRCh38/seqs_for_alignment_pipelines.ucsc_ids/GCA_000001405.15_GRCh38_full_analysis_set.fna.gz)
 
+Extract Files
+```
+tar -xvf GCA_000001405.15_GRCh38_full_analysis_set.fna.bwa_index.tar.gz
+gunzip GCA_000001405.15_GRCh38_full_analysis_set.fna.gz
+```
+
+Create Dictionary
+```
+gatk CreateSequenceDictionary GCA_000001405.15_GRCh38_full_analysis_set.fna
+```
+Struktur Referensi :
+```
+GCA_000001405.15_GRCh38_full_analysis_set.dict
+GCA_000001405.15_GRCh38_full_analysis_set.fna
+GCA_000001405.15_GRCh38_full_analysis_set.fna.alt
+GCA_000001405.15_GRCh38_full_analysis_set.fna.amb
+GCA_000001405.15_GRCh38_full_analysis_set.fna.ann
+GCA_000001405.15_GRCh38_full_analysis_set.fna.bwt
+GCA_000001405.15_GRCh38_full_analysis_set.fna.fai
+GCA_000001405.15_GRCh38_full_analysis_set.fna.pac
+GCA_000001405.15_GRCh38_full_analysis_set.fna.sa
+```
+
+# FQ2BAM
 
 ```
 docker run --gpus all --rm -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun fq2bam --ref /mnt/disksample/sample/grch38.fna.gz --in-fq /mnt/disksample/sample/test/wholeexome/SRR24751367_1.fastq /mnt/disksample/sample/test/wholeexome/SRR24751367_2.fastq --out-bam /mnt/disksample/sample/test/wholeexome/SRR24751367_fq2bam_output.bam
