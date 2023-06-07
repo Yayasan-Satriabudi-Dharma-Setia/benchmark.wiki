@@ -159,6 +159,7 @@ docker run --gpus all --rm -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidi
 ```
 
 Outoput : 
+```
 [PB Info 2023-Jun-06 06:38:41] ------------------------------------------------------------------------------
 [PB Info 2023-Jun-06 06:38:41] ||                 Parabricks accelerated Genomics Pipeline                 ||
 [PB Info 2023-Jun-06 06:38:41] ||                              Version 4.0.0-1                             ||
