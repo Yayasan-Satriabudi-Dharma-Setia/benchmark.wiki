@@ -1,3 +1,20 @@
+## Spesifikasi Server
+```
+GPU-accelerated p3s | p3s.4xlarge.8 | 16 vCPUs | 128 GiB | Intel Cascade Lake 3.0GHz | 8 / 15 Gbit/s | 2,000,000 PPS | GPU: 2 * NVIDIA A100 40GB P
+```
+
+## Sample
+* [SRR24751367](https://trace.ncbi.nlm.nih.gov/Traces/?view=run_browser&acc=SRR24751367&display=metadata)
+* [Referensi](https://www.ncbi.nlm.nih.gov/nuccore/NC_000006.12)
+
+Download Sample :
+```
+prefetch SRR24751367 -X 100G
+fasterq-dump SRR24751367.sra
+```
+
+
+
 ```
 docker run --gpus all --rm -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun fq2bam --ref /mnt/disksample/sample/grch38.fna.gz --in-fq /mnt/disksample/sample/test/wholeexome/SRR24751367_1.fastq /mnt/disksample/sample/test/wholeexome/SRR24751367_2.fastq --out-bam /mnt/disksample/sample/test/wholeexome/SRR24751367_fq2bam_output.bam
 ```
