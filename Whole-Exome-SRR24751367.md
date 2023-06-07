@@ -153,7 +153,7 @@ Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentatio
 ```
 
 
-## Variant Calling
+# Variant Calling
 ```
 docker run --gpus all --rm -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun haplotypecaller --ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna --in-bam /mnt/disksample/sample/test/wholeexome/SRR24751367_fq2bam_output.bam --out-variants /mnt/disksample/sample/test/wholeexome/SRR24751367_variants.vcf
 ```
