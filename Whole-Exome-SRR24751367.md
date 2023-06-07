@@ -204,7 +204,7 @@ Outoput :
 [PB Info 2023-Jun-06 06:44:02] ------------------------------------------------------------------------------
 /usr/local/parabricks/binaries//bin/htvc /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna /mnt/disksample/sample/test/wholeexome/SRR24751367_fq2bam_output.bam 1 -o /mnt/disksample/sample/test/wholeexome/SRR24751367_variants.vcf -nt 5
 Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
-
+```
 
 ## List File
 ```
