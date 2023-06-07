@@ -41,7 +41,7 @@ GCA_000001405.15_GRCh38_full_analysis_set.fna.pac
 GCA_000001405.15_GRCh38_full_analysis_set.fna.sa
 ```
 
-# FQ2BAM
+# Allignment
 
 ```
 docker run --gpus all --rm -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun fq2bam --ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna --in-fq /mnt/disksample/sample/test/wholeexome/SRR24751367_1.fastq /mnt/disksample/sample/test/wholeexome/SRR24751367_2.fastq --out-bam /mnt/disksample/sample/test/wholeexome/SRR24751367_fq2bam_output.bam
@@ -152,6 +152,8 @@ GPU-BWA Mem time: 767.301701 seconds
 Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
 ```
 
+
+## Variant Calling
 ```
 docker run --gpus all --rm -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun haplotypecaller --ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna --in-bam /mnt/disksample/sample/test/wholeexome/SRR24751367_fq2bam_output.bam --out-variants /mnt/disksample/sample/test/wholeexome/SRR24751367_variants.vcf
 ```
