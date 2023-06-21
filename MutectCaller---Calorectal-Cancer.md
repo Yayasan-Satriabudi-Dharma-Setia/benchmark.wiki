@@ -556,3 +556,410 @@ Output :
 [PB Info 2023-Jun-18 05:25:11] ------------------------------------------------------------------------------
 Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
 ```
+
+# Apply BQSQ Normal Sample
+```
+docker run --rm --gpus all -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun applybqsr \
+--ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna \
+--in-bam /mnt/disksample/sample/test/mutec/normal.bam \
+--in-recal-file /mnt/disksample/sample/test/mutec/normal.bqsr.table \
+--out-bam /mnt/disksample/sample/test/mutec/normal.abqsr.bam
+```
+
+Output :
+```
+[PB Info 2023-Jun-18 05:25:22] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:25:22] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2023-Jun-18 05:25:22] ||                              Version 4.0.0-1                             ||
+[PB Info 2023-Jun-18 05:25:22] ||                                 applybqsr                                ||
+[PB Info 2023-Jun-18 05:25:22] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:25:22] ProgressMeter -  Current-Locus   Elapsed-Minutes
+
+[PB Info 2023-Jun-18 05:25:23] ProgressMeter -  :0      0.0
+[PB Info 2023-Jun-18 05:25:24] ProgressMeter -  :0      0.0
+[PB Info 2023-Jun-18 05:25:25] ProgressMeter -  :0      0.1
+[PB Info 2023-Jun-18 05:25:26] ProgressMeter -  :0      0.1
+[PB Info 2023-Jun-18 05:25:27] ProgressMeter -  chr1:6210872    0.1
+[PB Info 2023-Jun-18 05:25:28] ProgressMeter -  chr1:37943704   0.1
+[PB Info 2023-Jun-18 05:25:29] ProgressMeter -  chr1:117950155  0.1
+[PB Info 2023-Jun-18 05:25:30] ProgressMeter -  chr1:166166127  0.1
+[PB Info 2023-Jun-18 05:25:31] ProgressMeter -  chr1:206868520  0.1
+[PB Info 2023-Jun-18 05:25:32] ProgressMeter -  chr2:27098020   0.2
+[PB Info 2023-Jun-18 05:25:33] ProgressMeter -  chr2:71434640   0.2
+[PB Info 2023-Jun-18 05:25:34] ProgressMeter -  chr2:109347178  0.2
+[PB Info 2023-Jun-18 05:25:35] ProgressMeter -  chr2:165949484  0.2
+[PB Info 2023-Jun-18 05:25:36] ProgressMeter -  chr2:208031592  0.2
+[PB Info 2023-Jun-18 05:25:37] ProgressMeter -  chr3:6673601    0.2
+[PB Info 2023-Jun-18 05:25:38] ProgressMeter -  chr3:50279063   0.3
+[PB Info 2023-Jun-18 05:25:39] ProgressMeter -  chr3:125385845  0.3
+[PB Info 2023-Jun-18 05:25:40] ProgressMeter -  chr3:189207464  0.3
+[PB Info 2023-Jun-18 05:25:41] ProgressMeter -  chr4:76213371   0.3
+[PB Info 2023-Jun-18 05:25:42] ProgressMeter -  chr5:17593916   0.3
+[PB Info 2023-Jun-18 05:25:43] ProgressMeter -  chr5:121852604  0.3
+[PB Info 2023-Jun-18 05:25:44] ProgressMeter -  chr5:176654783  0.4
+[PB Info 2023-Jun-18 05:25:45] ProgressMeter -  chr6:30690650   0.4
+[PB Info 2023-Jun-18 05:25:46] ProgressMeter -  chr6:41035114   0.4
+[PB Info 2023-Jun-18 05:25:47] ProgressMeter -  chr6:129157472  0.4
+[PB Info 2023-Jun-18 05:25:48] ProgressMeter -  chr7:5607537    0.4
+[PB Info 2023-Jun-18 05:25:49] ProgressMeter -  chr7:48007173   0.5
+[PB Info 2023-Jun-18 05:25:50] ProgressMeter -  chr7:92577239   0.5
+[PB Info 2023-Jun-18 05:25:51] ProgressMeter -  chr7:107998406  0.5
+[PB Info 2023-Jun-18 05:25:52] ProgressMeter -  chr7:144129467  0.5
+[PB Info 2023-Jun-18 05:25:53] ProgressMeter -  chr8:73092770   0.5
+[PB Info 2023-Jun-18 05:25:54] ProgressMeter -  chr9:34241997   0.5
+[PB Info 2023-Jun-18 05:25:55] ProgressMeter -  chr9:130835608  0.6
+[PB Info 2023-Jun-18 05:25:56] ProgressMeter -  chr10:87060912  0.6
+[PB Info 2023-Jun-18 05:25:57] ProgressMeter -  chr11:6611453   0.6
+[PB Info 2023-Jun-18 05:25:58] ProgressMeter -  chr11:66744797  0.6
+[PB Info 2023-Jun-18 05:25:59] ProgressMeter -  chr12:2979592   0.6
+[PB Info 2023-Jun-18 05:26:00] ProgressMeter -  chr12:70430246  0.6
+[PB Info 2023-Jun-18 05:26:01] ProgressMeter -  chr13:32257854  0.7
+[PB Info 2023-Jun-18 05:26:02] ProgressMeter -  chr14:24334447  0.7
+[PB Info 2023-Jun-18 05:26:03] ProgressMeter -  chr15:50945644  0.7
+[PB Info 2023-Jun-18 05:26:04] ProgressMeter -  chr16:5091733   0.7
+[PB Info 2023-Jun-18 05:26:05] ProgressMeter -  chr16:66948592  0.7
+[PB Info 2023-Jun-18 05:26:06] ProgressMeter -  chr17:16138088  0.7
+[PB Info 2023-Jun-18 05:26:07] ProgressMeter -  chr17:42850184  0.8
+[PB Info 2023-Jun-18 05:26:08] ProgressMeter -  chr17:80429827  0.8
+[PB Info 2023-Jun-18 05:26:09] ProgressMeter -  chr19:13889297  0.8
+[PB Info 2023-Jun-18 05:26:10] ProgressMeter -  chr19:41410673  0.8
+[PB Info 2023-Jun-18 05:26:11] ProgressMeter -  chr19:54312110  0.8
+[PB Info 2023-Jun-18 05:26:12] ProgressMeter -  chr20:31477860  0.8
+[PB Info 2023-Jun-18 05:26:13] ProgressMeter -  chr20:63735357  0.8
+[PB Info 2023-Jun-18 05:26:14] ProgressMeter -  chr22:43833600  0.9
+[PB Info 2023-Jun-18 05:26:15] ProgressMeter -  chrX:53085236   0.9
+[PB Info 2023-Jun-18 05:26:16] ProgressMeter -  chrX:120950031  0.9
+[PB Info 2023-Jun-18 05:26:17] ProgressMeter -  Unmapped:0      0.9
+[PB Info 2023-Jun-18 05:26:18] Time 56.147(444.262) seconds
+[PB Info 2023-Jun-18 05:26:18] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:26:18] ||        Program:                                         applybqsr        ||
+[PB Info 2023-Jun-18 05:26:18] ||        Version:                                           4.0.0-1        ||
+[PB Info 2023-Jun-18 05:26:18] ||        Start Time:                       Sun Jun 18 05:25:22 2023        ||
+[PB Info 2023-Jun-18 05:26:18] ||        End Time:                         Sun Jun 18 05:26:18 2023        ||
+[PB Info 2023-Jun-18 05:26:18] ||        Total Time:                                     56 seconds        ||
+[PB Info 2023-Jun-18 05:26:18] ------------------------------------------------------------------------------
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+```
+
+# Apply BQSQ Tumor Sample
+```
+docker run --rm --gpus all -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun applybqsr \
+--ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna \
+--in-bam /mnt/disksample/sample/test/mutec/tumor.bam \
+--in-recal-file /mnt/disksample/sample/test/mutec/tumor.bqsr.table \
+--out-bam /mnt/disksample/sample/test/mutec/tumor.abqsr.bam
+```
+
+Output :
+```
+[PB Info 2023-Jun-18 05:26:29] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:26:29] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2023-Jun-18 05:26:29] ||                              Version 4.0.0-1                             ||
+[PB Info 2023-Jun-18 05:26:29] ||                                 applybqsr                                ||
+[PB Info 2023-Jun-18 05:26:29] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:26:29] ProgressMeter -  Current-Locus   Elapsed-Minutes
+
+[PB Info 2023-Jun-18 05:26:30] ProgressMeter -  :0      0.0
+[PB Info 2023-Jun-18 05:26:31] ProgressMeter -  :0      0.0
+[PB Info 2023-Jun-18 05:26:32] ProgressMeter -  :0      0.1
+[PB Info 2023-Jun-18 05:26:33] ProgressMeter -  :0      0.1
+[PB Info 2023-Jun-18 05:26:34] ProgressMeter -  :0      0.1
+[PB Info 2023-Jun-18 05:26:35] ProgressMeter -  chr1:19081306   0.1
+[PB Info 2023-Jun-18 05:26:36] ProgressMeter -  chr1:76868537   0.1
+[PB Info 2023-Jun-18 05:26:37] ProgressMeter -  chr1:150950847  0.1
+[PB Info 2023-Jun-18 05:26:38] ProgressMeter -  chr1:160087397  0.1
+[PB Info 2023-Jun-18 05:26:39] ProgressMeter -  chr1:178466056  0.2
+[PB Info 2023-Jun-18 05:26:40] ProgressMeter -  chr1:211369490  0.2
+[PB Info 2023-Jun-18 05:26:41] ProgressMeter -  chr1:246860907  0.2
+[PB Info 2023-Jun-18 05:26:42] ProgressMeter -  chr2:32916443   0.2
+[PB Info 2023-Jun-18 05:26:43] ProgressMeter -  chr2:85608974   0.2
+[PB Info 2023-Jun-18 05:26:44] ProgressMeter -  chr2:119230972  0.2
+[PB Info 2023-Jun-18 05:26:45] ProgressMeter -  chr2:176171471  0.3
+[PB Info 2023-Jun-18 05:26:46] ProgressMeter -  chr2:219031384  0.3
+[PB Info 2023-Jun-18 05:26:47] ProgressMeter -  chr3:28492018   0.3
+[PB Info 2023-Jun-18 05:26:48] ProgressMeter -  chr3:51381517   0.3
+[PB Info 2023-Jun-18 05:26:49] ProgressMeter -  chr3:120795892  0.3
+[PB Info 2023-Jun-18 05:26:50] ProgressMeter -  chr3:190408108  0.3
+[PB Info 2023-Jun-18 05:26:51] ProgressMeter -  chr4:76104083   0.4
+[PB Info 2023-Jun-18 05:26:52] ProgressMeter -  chr4:176195661  0.4
+[PB Info 2023-Jun-18 05:26:53] ProgressMeter -  chr5:56856542   0.4
+[PB Info 2023-Jun-18 05:26:54] ProgressMeter -  chr5:141137121  0.4
+[PB Info 2023-Jun-18 05:26:55] ProgressMeter -  chr5:181114350  0.4
+[PB Info 2023-Jun-18 05:26:56] ProgressMeter -  chr6:31531114   0.5
+[PB Info 2023-Jun-18 05:26:57] ProgressMeter -  chr6:42666153   0.5
+[PB Info 2023-Jun-18 05:26:58] ProgressMeter -  chr6:142169610  0.5
+[PB Info 2023-Jun-18 05:26:59] ProgressMeter -  chr7:5216674    0.5
+[PB Info 2023-Jun-18 05:27:00] ProgressMeter -  chr7:43938378   0.5
+[PB Info 2023-Jun-18 05:27:01] ProgressMeter -  chr7:74056545   0.5
+[PB Info 2023-Jun-18 05:27:02] ProgressMeter -  chr7:100214003  0.6
+[PB Info 2023-Jun-18 05:27:03] ProgressMeter -  chr7:128339111  0.6
+[PB Info 2023-Jun-18 05:27:04] ProgressMeter -  chr8:213439     0.6
+[PB Info 2023-Jun-18 05:27:05] ProgressMeter -  chr8:138250793  0.6
+[PB Info 2023-Jun-18 05:27:06] ProgressMeter -  chr9:65737638   0.6
+[PB Info 2023-Jun-18 05:27:07] ProgressMeter -  chr9:127890528  0.6
+[PB Info 2023-Jun-18 05:27:08] ProgressMeter -  chr10:34378001  0.7
+[PB Info 2023-Jun-18 05:27:09] ProgressMeter -  chr10:133750001 0.7
+[PB Info 2023-Jun-18 05:27:10] ProgressMeter -  chr11:72221476  0.7
+[PB Info 2023-Jun-18 05:27:11] ProgressMeter -  chr12:6597904   0.7
+[PB Info 2023-Jun-18 05:27:12] ProgressMeter -  chr12:57190782  0.7
+[PB Info 2023-Jun-18 05:27:13] ProgressMeter -  chr13:24540707  0.7
+[PB Info 2023-Jun-18 05:27:14] ProgressMeter -  chr14:61767137  0.8
+[PB Info 2023-Jun-18 05:27:15] ProgressMeter -  chr15:40296182  0.8
+[PB Info 2023-Jun-18 05:27:16] ProgressMeter -  chr15:85579513  0.8
+[PB Info 2023-Jun-18 05:27:17] ProgressMeter -  chr16:21950043  0.8
+[PB Info 2023-Jun-18 05:27:18] ProgressMeter -  chr17:1485684   0.8
+[PB Info 2023-Jun-18 05:27:19] ProgressMeter -  chr17:37388761  0.8
+[PB Info 2023-Jun-18 05:27:20] ProgressMeter -  chr17:64213603  0.8
+[PB Info 2023-Jun-18 05:27:21] ProgressMeter -  chr19:746435    0.9
+[PB Info 2023-Jun-18 05:27:22] ProgressMeter -  chr19:17517992  0.9
+[PB Info 2023-Jun-18 05:27:23] ProgressMeter -  chr19:53882480  0.9
+[PB Info 2023-Jun-18 05:27:24] ProgressMeter -  chr20:47622216  0.9
+[PB Info 2023-Jun-18 05:27:25] ProgressMeter -  chr22:30607104  0.9
+[PB Info 2023-Jun-18 05:27:26] ProgressMeter -  chrX:74742220   0.9
+[PB Info 2023-Jun-18 05:27:27] ProgressMeter -  chr6_GL000255v2_alt:2281139     1.0
+[PB Info 2023-Jun-18 05:27:28] Time 59.159(468.873) seconds
+[PB Info 2023-Jun-18 05:27:28] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:27:28] ||        Program:                                         applybqsr        ||
+[PB Info 2023-Jun-18 05:27:28] ||        Version:                                           4.0.0-1        ||
+[PB Info 2023-Jun-18 05:27:28] ||        Start Time:                       Sun Jun 18 05:26:29 2023        ||
+[PB Info 2023-Jun-18 05:27:28] ||        End Time:                         Sun Jun 18 05:27:28 2023        ||
+[PB Info 2023-Jun-18 05:27:28] ||        Total Time:                                     59 seconds        ||
+[PB Info 2023-Jun-18 05:27:28] ------------------------------------------------------------------------------
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+```
+
+# Rename sample normal name
+```
+gatk AddOrReplaceReadGroups \
+       I=normal.abqsr.bam \
+       O=rename.normal.abqsr.bam \
+       RGID=4 \
+       RGLB=lib1 \
+       RGPL=ILLUMINA \
+       RGPU=unit1 \
+       RGSM=normal
+```
+
+Output :
+```
+Using GATK jar /opt/gatk-4.3.0.0/gatk-package-4.3.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /opt/gatk-4.3.0.0/gatk-package-4.3.0.0-local.jar AddOrReplaceReadGroups I=normal.abqsr.bam O=rename.normal.abqsr.bam RGID=4 RGLB=lib1 RGPL=ILLUMINA RGPU=unit1 RGSM=normal
+INFO    2023-06-18 13:27:32     AddOrReplaceReadGroups
+
+********** NOTE: Picard's command line syntax is changing.
+**********
+********** For more information, please see:
+**********
+https://github.com/broadinstitute/picard/wiki/Command-Line-Syntax-Transition-For-Users-(Pre-Transition)
+**********
+********** The command line looks like this in the new syntax:
+**********
+**********    AddOrReplaceReadGroups -I normal.abqsr.bam -O rename.normal.abqsr.bam -RGID 4 -RGLB lib1 -RGPL ILLUMINA -RGPU unit1 -RGSM normal
+**********
+
+
+13:27:32.077 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/gatk-4.3.0.0/gatk-package-4.3.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+[Sun Jun 18 13:27:32 CST 2023] AddOrReplaceReadGroups INPUT=normal.abqsr.bam OUTPUT=rename.normal.abqsr.bam RGID=4 RGLB=lib1 RGPL=ILLUMINA RGPU=unit1 RGSM=normal    VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=2 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json USE_JDK_DEFLATER=false USE_JDK_INFLATER=false
+[Sun Jun 18 13:27:32 CST 2023] Executing as root@ecs-e621 on Linux 4.15.0-208-generic amd64; OpenJDK 64-Bit Server VM 17.0.7+7-Ubuntu-0ubuntu118.04; Deflater: Intel; Inflater: Intel; Provider GCS is available; Picard version: 4.3.0.0
+INFO    2023-06-18 13:27:32     AddOrReplaceReadGroups  Created read-group ID=4 PL=ILLUMINA LB=lib1 SM=normal
+
+INFO    2023-06-18 13:27:35     AddOrReplaceReadGroups  Processed     1,000,000 records.  Elapsed time: 00:00:03s.  Time for last 1,000,000:    3s.  Last read position: chr1:43,553,580
+INFO    2023-06-18 13:27:38     AddOrReplaceReadGroups  Processed     2,000,000 records.  Elapsed time: 00:00:06s.  Time for last 1,000,000:    3s.  Last read position: chr1:153,024,045
+INFO    2023-06-18 13:27:41     AddOrReplaceReadGroups  Processed     3,000,000 records.  Elapsed time: 00:00:09s.  Time for last 1,000,000:    3s.  Last read position: chr2:3,767,712
+INFO    2023-06-18 13:27:44     AddOrReplaceReadGroups  Processed     4,000,000 records.  Elapsed time: 00:00:12s.  Time for last 1,000,000:    3s.  Last read position: chr2:106,436,459
+INFO    2023-06-18 13:27:47     AddOrReplaceReadGroups  Processed     5,000,000 records.  Elapsed time: 00:00:15s.  Time for last 1,000,000:    3s.  Last read position: chr2:219,013,252
+INFO    2023-06-18 13:27:50     AddOrReplaceReadGroups  Processed     6,000,000 records.  Elapsed time: 00:00:18s.  Time for last 1,000,000:    3s.  Last read position: chr3:52,401,615
+INFO    2023-06-18 13:27:54     AddOrReplaceReadGroups  Processed     7,000,000 records.  Elapsed time: 00:00:21s.  Time for last 1,000,000:    3s.  Last read position: chr3:195,769,114
+INFO    2023-06-18 13:27:57     AddOrReplaceReadGroups  Processed     8,000,000 records.  Elapsed time: 00:00:24s.  Time for last 1,000,000:    3s.  Last read position: chr5:17,597,423
+INFO    2023-06-18 13:28:00     AddOrReplaceReadGroups  Processed     9,000,000 records.  Elapsed time: 00:00:28s.  Time for last 1,000,000:    3s.  Last read position: chr5:178,982,953
+INFO    2023-06-18 13:28:03     AddOrReplaceReadGroups  Processed    10,000,000 records.  Elapsed time: 00:00:31s.  Time for last 1,000,000:    3s.  Last read position: chr6:106,308,386
+INFO    2023-06-18 13:28:06     AddOrReplaceReadGroups  Processed    11,000,000 records.  Elapsed time: 00:00:34s.  Time for last 1,000,000:    3s.  Last read position: chr7:50,447,069
+INFO    2023-06-18 13:28:09     AddOrReplaceReadGroups  Processed    12,000,000 records.  Elapsed time: 00:00:37s.  Time for last 1,000,000:    3s.  Last read position: chr7:129,456,472
+INFO    2023-06-18 13:28:13     AddOrReplaceReadGroups  Processed    13,000,000 records.  Elapsed time: 00:00:40s.  Time for last 1,000,000:    3s.  Last read position: chr8:100,225,234
+INFO    2023-06-18 13:28:16     AddOrReplaceReadGroups  Processed    14,000,000 records.  Elapsed time: 00:00:44s.  Time for last 1,000,000:    3s.  Last read position: chr9:95,449,178
+INFO    2023-06-18 13:28:19     AddOrReplaceReadGroups  Processed    15,000,000 records.  Elapsed time: 00:00:47s.  Time for last 1,000,000:    3s.  Last read position: chr10:43,556,966
+INFO    2023-06-18 13:28:22     AddOrReplaceReadGroups  Processed    16,000,000 records.  Elapsed time: 00:00:50s.  Time for last 1,000,000:    3s.  Last read position: chr11:747,449
+INFO    2023-06-18 13:28:25     AddOrReplaceReadGroups  Processed    17,000,000 records.  Elapsed time: 00:00:53s.  Time for last 1,000,000:    3s.  Last read position: chr11:73,084,184
+INFO    2023-06-18 13:28:28     AddOrReplaceReadGroups  Processed    18,000,000 records.  Elapsed time: 00:00:56s.  Time for last 1,000,000:    3s.  Last read position: chr12:47,798,166
+INFO    2023-06-18 13:28:31     AddOrReplaceReadGroups  Processed    19,000,000 records.  Elapsed time: 00:00:59s.  Time for last 1,000,000:    3s.  Last read position: chr12:123,626,395
+INFO    2023-06-18 13:28:34     AddOrReplaceReadGroups  Processed    20,000,000 records.  Elapsed time: 00:01:02s.  Time for last 1,000,000:    3s.  Last read position: chr14:38,210,052
+INFO    2023-06-18 13:28:38     AddOrReplaceReadGroups  Processed    21,000,000 records.  Elapsed time: 00:01:05s.  Time for last 1,000,000:    3s.  Last read position: chr15:75,266,444
+INFO    2023-06-18 13:28:41     AddOrReplaceReadGroups  Processed    22,000,000 records.  Elapsed time: 00:01:08s.  Time for last 1,000,000:    3s.  Last read position: chr16:29,464,103
+INFO    2023-06-18 13:28:44     AddOrReplaceReadGroups  Processed    23,000,000 records.  Elapsed time: 00:01:11s.  Time for last 1,000,000:    3s.  Last read position: chr17:7,382,977
+INFO    2023-06-18 13:28:47     AddOrReplaceReadGroups  Processed    24,000,000 records.  Elapsed time: 00:01:15s.  Time for last 1,000,000:    3s.  Last read position: chr17:44,006,552
+INFO    2023-06-18 13:28:50     AddOrReplaceReadGroups  Processed    25,000,000 records.  Elapsed time: 00:01:18s.  Time for last 1,000,000:    3s.  Last read position: chr17:81,260,266
+INFO    2023-06-18 13:28:53     AddOrReplaceReadGroups  Processed    26,000,000 records.  Elapsed time: 00:01:21s.  Time for last 1,000,000:    3s.  Last read position: chr19:13,115,619
+INFO    2023-06-18 13:28:56     AddOrReplaceReadGroups  Processed    27,000,000 records.  Elapsed time: 00:01:24s.  Time for last 1,000,000:    3s.  Last read position: chr19:49,023,005
+INFO    2023-06-18 13:28:59     AddOrReplaceReadGroups  Processed    28,000,000 records.  Elapsed time: 00:01:27s.  Time for last 1,000,000:    3s.  Last read position: chr20:32,435,317
+INFO    2023-06-18 13:29:02     AddOrReplaceReadGroups  Processed    29,000,000 records.  Elapsed time: 00:01:30s.  Time for last 1,000,000:    2s.  Last read position: chr21:15,777,770
+INFO    2023-06-18 13:29:05     AddOrReplaceReadGroups  Processed    30,000,000 records.  Elapsed time: 00:01:33s.  Time for last 1,000,000:    3s.  Last read position: chrX:12,674,777
+INFO    2023-06-18 13:29:09     AddOrReplaceReadGroups  Processed    31,000,000 records.  Elapsed time: 00:01:36s.  Time for last 1,000,000:    3s.  Last read position: chrX:72,727,956
+INFO    2023-06-18 13:29:11     AddOrReplaceReadGroups  Processed    32,000,000 records.  Elapsed time: 00:01:39s.  Time for last 1,000,000:    2s.  Last read position: chrX:154,338,702
+[Sun Jun 18 13:29:13 CST 2023] picard.sam.AddOrReplaceReadGroups done. Elapsed time: 1.69 minutes.
+Runtime.totalMemory()=629145600
+Tool returned:
+0
+```
+
+# Rename sample tumor name
+```	  
+gatk AddOrReplaceReadGroups \
+       I=tumor.abqsr.bam \
+       O=rename.tumor.abqsr.bam \
+       RGID=3 \
+       RGLB=lib1 \
+       RGPL=ILLUMINA \
+       RGPU=unit2 \
+       RGSM=tumor
+```
+
+Output :
+```
+Using GATK jar /opt/gatk-4.3.0.0/gatk-package-4.3.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /opt/gatk-4.3.0.0/gatk-package-4.3.0.0-local.jar AddOrReplaceReadGroups I=tumor.abqsr.bam O=rename.tumor.abqsr.bam RGID=3 RGLB=lib1 RGPL=ILLUMINA RGPU=unit2 RGSM=tumor
+INFO    2023-06-18 13:29:14     AddOrReplaceReadGroups
+
+********** NOTE: Picard's command line syntax is changing.
+**********
+********** For more information, please see:
+**********
+https://github.com/broadinstitute/picard/wiki/Command-Line-Syntax-Transition-For-Users-(Pre-Transition)
+**********
+********** The command line looks like this in the new syntax:
+**********
+**********    AddOrReplaceReadGroups -I tumor.abqsr.bam -O rename.tumor.abqsr.bam -RGID 3 -RGLB lib1 -RGPL ILLUMINA -RGPU unit2 -RGSM tumor
+**********
+
+
+13:29:14.844 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/opt/gatk-4.3.0.0/gatk-package-4.3.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+[Sun Jun 18 13:29:14 CST 2023] AddOrReplaceReadGroups INPUT=tumor.abqsr.bam OUTPUT=rename.tumor.abqsr.bam RGID=3 RGLB=lib1 RGPL=ILLUMINA RGPU=unit2 RGSM=tumor    VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=2 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json USE_JDK_DEFLATER=false USE_JDK_INFLATER=false
+[Sun Jun 18 13:29:14 CST 2023] Executing as root@ecs-e621 on Linux 4.15.0-208-generic amd64; OpenJDK 64-Bit Server VM 17.0.7+7-Ubuntu-0ubuntu118.04; Deflater: Intel; Inflater: Intel; Provider GCS is available; Picard version: 4.3.0.0
+INFO    2023-06-18 13:29:14     AddOrReplaceReadGroups  Created read-group ID=3 PL=ILLUMINA LB=lib1 SM=tumor
+
+INFO    2023-06-18 13:29:18     AddOrReplaceReadGroups  Processed     1,000,000 records.  Elapsed time: 00:00:03s.  Time for last 1,000,000:    3s.  Last read position: chr1:51,271,117
+INFO    2023-06-18 13:29:21     AddOrReplaceReadGroups  Processed     2,000,000 records.  Elapsed time: 00:00:06s.  Time for last 1,000,000:    3s.  Last read position: chr1:152,215,979
+INFO    2023-06-18 13:29:24     AddOrReplaceReadGroups  Processed     3,000,000 records.  Elapsed time: 00:00:09s.  Time for last 1,000,000:    2s.  Last read position: chr1:201,649,252
+INFO    2023-06-18 13:29:27     AddOrReplaceReadGroups  Processed     4,000,000 records.  Elapsed time: 00:00:12s.  Time for last 1,000,000:    3s.  Last read position: chr2:25,749,912
+INFO    2023-06-18 13:29:30     AddOrReplaceReadGroups  Processed     5,000,000 records.  Elapsed time: 00:00:15s.  Time for last 1,000,000:    3s.  Last read position: chr2:110,536,047
+INFO    2023-06-18 13:29:33     AddOrReplaceReadGroups  Processed     6,000,000 records.  Elapsed time: 00:00:18s.  Time for last 1,000,000:    3s.  Last read position: chr2:219,164,170
+INFO    2023-06-18 13:29:36     AddOrReplaceReadGroups  Processed     7,000,000 records.  Elapsed time: 00:00:21s.  Time for last 1,000,000:    3s.  Last read position: chr3:49,718,790
+INFO    2023-06-18 13:29:39     AddOrReplaceReadGroups  Processed     8,000,000 records.  Elapsed time: 00:00:24s.  Time for last 1,000,000:    3s.  Last read position: chr3:172,802,736
+INFO    2023-06-18 13:29:42     AddOrReplaceReadGroups  Processed     9,000,000 records.  Elapsed time: 00:00:28s.  Time for last 1,000,000:    3s.  Last read position: chr4:151,577,544
+INFO    2023-06-18 13:29:46     AddOrReplaceReadGroups  Processed    10,000,000 records.  Elapsed time: 00:00:31s.  Time for last 1,000,000:    3s.  Last read position: chr5:134,319,373
+INFO    2023-06-18 13:29:49     AddOrReplaceReadGroups  Processed    11,000,000 records.  Elapsed time: 00:00:34s.  Time for last 1,000,000:    3s.  Last read position: chr6:31,645,390
+INFO    2023-06-18 13:29:52     AddOrReplaceReadGroups  Processed    12,000,000 records.  Elapsed time: 00:00:37s.  Time for last 1,000,000:    3s.  Last read position: chr6:142,772,379
+INFO    2023-06-18 13:29:55     AddOrReplaceReadGroups  Processed    13,000,000 records.  Elapsed time: 00:00:40s.  Time for last 1,000,000:    3s.  Last read position: chr7:63,349,413
+INFO    2023-06-18 13:29:58     AddOrReplaceReadGroups  Processed    14,000,000 records.  Elapsed time: 00:00:43s.  Time for last 1,000,000:    3s.  Last read position: chr7:130,733,435
+INFO    2023-06-18 13:30:01     AddOrReplaceReadGroups  Processed    15,000,000 records.  Elapsed time: 00:00:46s.  Time for last 1,000,000:    3s.  Last read position: chr8:56,166,308
+INFO    2023-06-18 13:30:04     AddOrReplaceReadGroups  Processed    16,000,000 records.  Elapsed time: 00:00:49s.  Time for last 1,000,000:    3s.  Last read position: chr9:62,844,875
+INFO    2023-06-18 13:30:07     AddOrReplaceReadGroups  Processed    17,000,000 records.  Elapsed time: 00:00:52s.  Time for last 1,000,000:    3s.  Last read position: chr9:136,378,770
+INFO    2023-06-18 13:30:10     AddOrReplaceReadGroups  Processed    18,000,000 records.  Elapsed time: 00:00:55s.  Time for last 1,000,000:    3s.  Last read position: chr10:98,251,095
+INFO    2023-06-18 13:30:14     AddOrReplaceReadGroups  Processed    19,000,000 records.  Elapsed time: 00:00:59s.  Time for last 1,000,000:    3s.  Last read position: chr11:49,118,911
+INFO    2023-06-18 13:30:17     AddOrReplaceReadGroups  Processed    20,000,000 records.  Elapsed time: 00:01:02s.  Time for last 1,000,000:    3s.  Last read position: chr11:125,908,467
+INFO    2023-06-18 13:30:20     AddOrReplaceReadGroups  Processed    21,000,000 records.  Elapsed time: 00:01:05s.  Time for last 1,000,000:    3s.  Last read position: chr12:63,600,213
+INFO    2023-06-18 13:30:23     AddOrReplaceReadGroups  Processed    22,000,000 records.  Elapsed time: 00:01:08s.  Time for last 1,000,000:    3s.  Last read position: chr13:96,488,145
+INFO    2023-06-18 13:30:26     AddOrReplaceReadGroups  Processed    23,000,000 records.  Elapsed time: 00:01:11s.  Time for last 1,000,000:    3s.  Last read position: chr14:104,986,463
+INFO    2023-06-18 13:30:29     AddOrReplaceReadGroups  Processed    24,000,000 records.  Elapsed time: 00:01:14s.  Time for last 1,000,000:    3s.  Last read position: chr15:73,927,414
+INFO    2023-06-18 13:30:32     AddOrReplaceReadGroups  Processed    25,000,000 records.  Elapsed time: 00:01:17s.  Time for last 1,000,000:    3s.  Last read position: chr16:19,440,250
+INFO    2023-06-18 13:30:35     AddOrReplaceReadGroups  Processed    26,000,000 records.  Elapsed time: 00:01:20s.  Time for last 1,000,000:    3s.  Last read position: chr17:4,434,044
+INFO    2023-06-18 13:30:38     AddOrReplaceReadGroups  Processed    27,000,000 records.  Elapsed time: 00:01:23s.  Time for last 1,000,000:    3s.  Last read position: chr17:41,423,792
+INFO    2023-06-18 13:30:41     AddOrReplaceReadGroups  Processed    28,000,000 records.  Elapsed time: 00:01:27s.  Time for last 1,000,000:    3s.  Last read position: chr18:2,937,710
+INFO    2023-06-18 13:30:45     AddOrReplaceReadGroups  Processed    29,000,000 records.  Elapsed time: 00:01:30s.  Time for last 1,000,000:    3s.  Last read position: chr19:9,213,856
+INFO    2023-06-18 13:30:48     AddOrReplaceReadGroups  Processed    30,000,000 records.  Elapsed time: 00:01:33s.  Time for last 1,000,000:    3s.  Last read position: chr19:45,672,746
+INFO    2023-06-18 13:30:51     AddOrReplaceReadGroups  Processed    31,000,000 records.  Elapsed time: 00:01:36s.  Time for last 1,000,000:    3s.  Last read position: chr20:37,199,108
+INFO    2023-06-18 13:30:54     AddOrReplaceReadGroups  Processed    32,000,000 records.  Elapsed time: 00:01:39s.  Time for last 1,000,000:    3s.  Last read position: chr22:19,221,317
+INFO    2023-06-18 13:30:57     AddOrReplaceReadGroups  Processed    33,000,000 records.  Elapsed time: 00:01:42s.  Time for last 1,000,000:    3s.  Last read position: chrX:52,630,304
+INFO    2023-06-18 13:31:00     AddOrReplaceReadGroups  Processed    34,000,000 records.  Elapsed time: 00:01:45s.  Time for last 1,000,000:    3s.  Last read position: chrUn_GL000213v1:139,135
+[Sun Jun 18 13:31:03 CST 2023] picard.sam.AddOrReplaceReadGroups done. Elapsed time: 1.81 minutes.
+Runtime.totalMemory()=629145600
+Tool returned:
+0
+```
+	   
+# MutectCaller
+```
+docker run --rm --gpus all -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun mutectcaller \
+--ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna \
+--tumor-name tumor \
+--in-tumor-bam /mnt/disksample/sample/test/mutec/rename.tumor.abqsr.bam \
+--in-normal-bam /mnt/disksample/sample/test/mutec/rename.normal.abqsr.bam \
+--normal-name normal \
+--out-vcf /mnt/disksample/sample/test/mutec/mutec_variants.vcf
+```
+
+Output :
+```
+[PB Info 2023-Jun-18 05:31:12] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:31:12] ||                 Parabricks accelerated Genomics Pipeline                 ||
+[PB Info 2023-Jun-18 05:31:12] ||                              Version 4.0.0-1                             ||
+[PB Info 2023-Jun-18 05:31:12] ||                             GPU-GATK4 mutect                             ||
+[PB Info 2023-Jun-18 05:31:12] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:31:38] ProgressMeter -  Current-Locus   Elapsed-Minutes Regions-Processed       Regions/Minute
+[PB Info 2023-Jun-18 05:31:48] chr1:19003131    0.2     72359   434154
+[PB Info 2023-Jun-18 05:31:58] chr1:44150172    0.3     172391  517173
+[PB Info 2023-Jun-18 05:32:08] chr1:93273436    0.5     329909  659818
+[PB Info 2023-Jun-18 05:32:18] chr1:151742191   0.7     452370  678555
+[PB Info 2023-Jun-18 05:32:28] chr1:179275016   0.8     555045  666054
+[PB Info 2023-Jun-18 05:32:38] chr1:225388524   1.0     713309  713309
+[PB Info 2023-Jun-18 05:32:48] chr2:20846331    1.2     870412  746067
+[PB Info 2023-Jun-18 05:32:58] chr2:71687830    1.3     1047353 785515
+[PB Info 2023-Jun-18 05:33:08] chr2:117863854   1.5     1189849 793233
+[PB Info 2023-Jun-18 05:33:18] chr2:168133483   1.7     1348827 809294
+[PB Info 2023-Jun-18 05:33:28] chr2:212895039   1.8     1497448 816790
+[PB Info 2023-Jun-18 05:33:38] chr3:12110318    2.0     1642535 821268
+[PB Info 2023-Jun-18 05:33:48] chr3:52329534    2.2     1781560 822258
+[PB Info 2023-Jun-18 05:33:58] chr3:102119800   2.3     1926639 825702
+[PB Info 2023-Jun-18 05:34:08] chr3:158625001   2.5     2106209 842484
+[PB Info 2023-Jun-18 05:34:18] chr4:6909200     2.7     2259216 847205
+[PB Info 2023-Jun-18 05:34:28] chr4:75768142    2.8     2434011 859063
+[PB Info 2023-Jun-18 05:34:38] chr4:133996545   3.0     2600312 866771
+[PB Info 2023-Jun-18 05:34:48] chr5:1813165     3.2     2770490 874891
+[PB Info 2023-Jun-18 05:34:58] chr5:62990265    3.3     2943679 883104
+[PB Info 2023-Jun-18 05:35:08] chr5:126551956   3.5     3121490 891854
+[PB Info 2023-Jun-18 05:35:18] chr5:173961001   3.7     3275281 893258
+[PB Info 2023-Jun-18 05:35:28] chr6:31401400    3.8     3414946 890855
+[PB Info 2023-Jun-18 05:35:38] chr6:64124920    4.0     3521208 880302
+[PB Info 2023-Jun-18 05:35:48] chr6:132105567   4.2     3705127 889230
+[PB Info 2023-Jun-18 05:35:58] chr7:5467121     4.3     3859900 890746
+[PB Info 2023-Jun-18 05:36:08] chr7:45878222    4.5     4005387 890086
+[PB Info 2023-Jun-18 05:36:18] chr7:93134102    4.7     4160290 891491
+[PB Info 2023-Jun-18 05:36:28] chr7:134255869   4.8     4305783 890852
+[PB Info 2023-Jun-18 05:36:38] chr8:18177359    5.0     4457374 891475
+[PB Info 2023-Jun-18 05:36:48] chr8:99561586    5.2     4705611 910763
+[PB Info 2023-Jun-18 05:36:58] chr9:30034980    5.3     4944995 927186
+[PB Info 2023-Jun-18 05:37:08] chr9:114004506   5.5     5161475 938450
+[PB Info 2023-Jun-18 05:37:18] chr10:20563056   5.7     5329570 940512
+[PB Info 2023-Jun-18 05:37:28] chr10:97612795   5.8     5582806 957052
+[PB Info 2023-Jun-18 05:37:38] chr11:18006447   6.0     5770926 961821
+[PB Info 2023-Jun-18 05:37:48] chr11:85554901   6.2     5979731 969686
+[PB Info 2023-Jun-18 05:37:58] chr12:7281348    6.3     6163431 973173
+[PB Info 2023-Jun-18 05:38:08] chr12:67698601   6.5     6356909 977986
+[PB Info 2023-Jun-18 05:38:18] chr13:20509588   6.7     6591120 988668
+[PB Info 2023-Jun-18 05:38:28] chr13:101347178  6.8     6837535 1.00061e+06
+[PB Info 2023-Jun-18 05:38:38] chr14:80358931   7.0     7070056 1.01001e+06
+[PB Info 2023-Jun-18 05:38:48] chr15:48868472   7.2     7252027 1.01191e+06
+[PB Info 2023-Jun-18 05:38:58] chr15:93834516   7.3     7418874 1.01166e+06
+[PB Info 2023-Jun-18 05:39:08] chr16:50529377   7.5     7589820 1.01198e+06
+[PB Info 2023-Jun-18 05:39:18] chr17:10675020   7.7     7769769 1.01345e+06
+[PB Info 2023-Jun-18 05:39:28] chr17:51436654   7.8     7918768 1.01091e+06
+[PB Info 2023-Jun-18 05:39:38] chr18:9410794    8.0     8072760 1.0091e+06
+[PB Info 2023-Jun-18 05:39:48] chr19:3998327    8.2     8281097 1.01401e+06
+[PB Info 2023-Jun-18 05:39:58] chr19:41942131   8.3     8425823 1.0111e+06
+[PB Info 2023-Jun-18 05:40:08] chr20:21891337   8.5     8577364 1.0091e+06
+[PB Info 2023-Jun-18 05:40:18] chr21:13244120   8.7     8742391 1.00874e+06
+[PB Info 2023-Jun-18 05:40:28] chr22:30513384   8.8     8912589 1.00897e+06
+[PB Info 2023-Jun-18 05:40:38] chrX:38644545    9.0     9119423 1.01327e+06
+[PB Info 2023-Jun-18 05:40:48] chrX:114110329   9.2     9344433 1.01939e+06
+[PB Info 2023-Jun-18 05:40:58] chrUn_KI270742v1:110392  9.3     9505054 1.0184e+06
+[PB Info 2023-Jun-18 05:41:08] Total time taken: 570.665228
+[PB Info 2023-Jun-18 05:41:09] ------------------------------------------------------------------------------
+[PB Info 2023-Jun-18 05:41:09] ||        Program:                                  GPU-GATK4 mutect        ||
+[PB Info 2023-Jun-18 05:41:09] ||        Version:                                           4.0.0-1        ||
+[PB Info 2023-Jun-18 05:41:09] ||        Start Time:                       Sun Jun 18 05:31:12 2023        ||
+[PB Info 2023-Jun-18 05:41:09] ||        End Time:                         Sun Jun 18 05:41:09 2023        ||
+[PB Info 2023-Jun-18 05:41:09] ||        Total Time:                           9 minutes 57 seconds        ||
+[PB Info 2023-Jun-18 05:41:09] ------------------------------------------------------------------------------
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+```
