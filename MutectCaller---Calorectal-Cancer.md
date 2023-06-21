@@ -40,8 +40,7 @@ GCA_000001405.15_GRCh38_full_analysis_set.fna.sa
 ```
 
 
-# Minimum 
-## Spesifikasi Server
+# Spesifikasi Server
 ```
 GPU-accelerated p3s | p3s.2xlarge.8 | 8 vCPUs | 64 GiB | Intel Cascade Lake 3.0GHz | 4 / 10 Gbit/s | 1,000,000 PPS | GPU: 1 * NVIDIA A100 40GB P
 ```
