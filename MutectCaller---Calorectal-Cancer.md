@@ -557,7 +557,7 @@ Output :
 Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
 ```
 
-# Apply BQSQ Normal Sample
+# Apply BQSR Normal Sample
 ```
 docker run --rm --gpus all -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun applybqsr \
 --ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna \
@@ -641,7 +641,7 @@ Output :
 Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
 ```
 
-# Apply BQSQ Tumor Sample
+# Apply BQSR Tumor Sample
 ```
 docker run --rm --gpus all -v /mnt/disksample:/mnt/disksample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun applybqsr \
 --ref /mnt/disksample/sample/GCA_000001405.15_GRCh38_full_analysis_set.fna \
