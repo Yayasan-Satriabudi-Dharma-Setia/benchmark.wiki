@@ -1,3 +1,4 @@
+
 Platinum Genomes
 https://hgdownload.soe.ucsc.edu/gbdb/hg38/platinumGenomes/
 
@@ -31,10 +32,11 @@ docker run --gpus all --rm -v /home/sample:/home/sample -w / nvcr.io/nvidia/clar
 --out-bam /home/sample/clara/SRR622461.bam
   ```
 </details>
+
 <details>
-  <summary>Output</summary>
-  
-  ```bash
+	<summary>Output</summary>
+	
+  ```
 [Parabricks Options Mesg]: Checking argument compatibility
 [Parabricks Options Mesg]: Automatically generating ID prefix
 [Parabricks Options Mesg]: Read group created for /home/sample/SRR622461_1.filt.fastq.gz and
@@ -282,7 +284,6 @@ docker run --gpus all --rm -v /home/sample:/home/sample -w / nvcr.io/nvidia/clar
 GPU-BWA Mem time: 792.200275 seconds
 [PB Info 2023-Aug-15 14:13:19] GPU-BWA Mem is finished.
 
-
 [main] CMD: /usr/local/parabricks/binaries//bin/bwa mem -Z ./pbOpts.txt /home/sample/ref/GCA_000001405.15_GRCh38_full_analysis_set.fna /home/sample/SRR622461_1.filt.fastq.gz /home/sample/SRR622461_2.filt.fastq.gz @RG\tID:SRR622461.1.1\tLB:lib1\tPL:bar\tSM:sample\tPU:SRR622461.1.1
 [main] Real time: 946.271 sec; CPU: 24993.664 sec
 [PB Info 2023-Aug-15 14:13:19] ------------------------------------------------------------------------------
@@ -327,13 +328,13 @@ GPU-BWA Mem time: 792.200275 seconds
 [PB Info 2023-Aug-15 14:14:23] ||        Total Time:                                     50 seconds        ||
 [PB Info 2023-Aug-15 14:14:23] ------------------------------------------------------------------------------
 Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
-  ```
+```
 </details>
-
 
 ### Variant Calling
 <details>
-  <summary>Script/summary>
+  <summary>Script</summary>
+  
   ```bash
 docker run --gpus all --rm -v /home/sample:/home/sample -w / nvcr.io/nvidia/clara/clara-parabricks:4.0.0-1 pbrun haplotypecaller \
 --ref /home/sample/ref/GCA_000001405.15_GRCh38_full_analysis_set.fna \
@@ -344,6 +345,7 @@ docker run --gpus all --rm -v /home/sample:/home/sample -w / nvcr.io/nvidia/clar
 
 <details>
   <summary>Output/summary>
+  
   ```bash
 [PB Info 2023-Aug-15 14:16:41] ------------------------------------------------------------------------------
 [PB Info 2023-Aug-15 14:16:41] ||                 Parabricks accelerated Genomics Pipeline                 ||
