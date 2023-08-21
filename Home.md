@@ -344,7 +344,7 @@ docker run --gpus all --rm -v /home/sample:/home/sample -w / nvcr.io/nvidia/clar
 </details>
 
 <details>
-  <summary>Output/summary>
+  <summary>Output</summary>
   
   ```bash
 [PB Info 2023-Aug-15 14:16:41] ------------------------------------------------------------------------------
@@ -387,6 +387,7 @@ docker run --gpus all --rm -v /home/sample:/home/sample -w / nvcr.io/nvidia/clar
 /usr/local/parabricks/binaries//bin/htvc /home/sample/ref/GCA_000001405.15_GRCh38_full_analysis_set.fna /home/sample/clara/SRR622461.bam 3 -o /home/sample/clara/SRR622461.vcf -nt 5
 Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
   ```
+  
 </details>
 
 ## Corcodance test
